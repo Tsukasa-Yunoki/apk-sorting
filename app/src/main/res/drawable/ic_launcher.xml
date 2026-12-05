@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- 背景 -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M4,4 h40 v40 h-40 z" />
+    <!-- 下矢印 (ダウンロード) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M22,6 h4 v13 h-4 z M14,17 h20 l-10,9 z" />
+    <!-- 仕分けトレイ (3区画) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M8,32 h32 v9 h-32 z" />
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M18,32 h3 v9 h-3 z M27,32 h3 v9 h-3 z" />
+</vector>
